@@ -9,6 +9,8 @@ Currently, many Pebble APIs, particularly health APIs, are only accessible from 
 3. PKJS forwards payload back to watch.
 4. Alloy JS receives payload and renders the values.
 
+Read more about the motivation to figure this out at https://cr0ybot.com/2026/05/reading-health-data-in-pebble-alloy/
+
 ![Screenshot of the watchface showing relayed health data](assets/screenshot.png)
 
 ## Building & running
