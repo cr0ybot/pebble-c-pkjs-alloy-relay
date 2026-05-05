@@ -14,9 +14,9 @@
 //   health_relay_deinit(); // before app exit
 //
 
-// Start the relay. Subscribes to the minute tick and schedules the first
-// health snapshot send.
+// Start the relay. Subscribes to health events and schedules an early
+// startup snapshot send.
 void health_relay_init(void);
 
-// Stop the relay. Cancels any pending retry timer.
+// Stop the relay. Cancels any pending timers.
 void health_relay_deinit(void);
