@@ -8,7 +8,7 @@
   "private": true,
   "dependencies": {},
   "pebble": {
-    "displayName": "Pebble C→PKJS→Alloy Relay",
+    "displayName": "Pebble C-PKJS-Alloy Relay",
     "uuid": "0f023b7b-a4be-4685-8a09-0360b54a79e3",
     "projectType": "moddable",
     "sdkVersion": "3",
@@ -20,8 +20,12 @@
     "watchapp": {
       "watchface": true
     },
+    "capabilities": [
+      "health"
+    ],
     "messageKeys": [
-      "dummy"
+      "HEALTH_STEPS",
+      "HEART_RATE_BPM"
     ],
     "resources": {
       "media": []
